@@ -1,5 +1,17 @@
 [
   {
+    "name": "LobbyClip",
+    "categories": [
+      "AI",
+      "Art",
+      "Paid"
+    ],
+    "link": "https://www.lobbyclip.com/",
+    "lastUpdated": "2026-12-29",
+    "description": "Two-photo duo clips for friends, couples or pets. Video generation is paid; separate photo-layout previews and PNG downloads are free without signup.",
+    "logoPath": "https://www.lobbyclip.com/images/lobbyclip-logo.webp"
+  },
+  {
     "name": "Flash Museum",
     "categories": ["Games", "Free"],
     "link": "https://flashmuseum.org",
